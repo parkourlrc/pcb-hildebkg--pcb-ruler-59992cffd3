@@ -1,0 +1,87 @@
+(footprint "MountingHole_8mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Mounting Hole 8.4mm, no annular, M8")
+	(tags "mounting hole 8.4mm no annular m8")
+	(property "Reference" "REF**"
+		(at 0 -6 0)
+		(layer "F.Fab")
+		(uuid "0818cd08-b392-4a22-a42e-cf6d32e831ef")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MountingHole_8mm"
+		(at 0 6 0)
+		(layer "F.Fab")
+		(uuid "828ea20f-2b9d-4e2c-8fcf-46f4831e4de5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6c18399d-b116-4aad-8e14-9eb929f7406f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "824f87e6-44e2-4ce3-acf3-d33d664e6cc5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(fp_circle
+		(center 0 0)
+		(end 4.4 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "b420248a-6c99-40d8-b1e3-b001eee2fa76")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "f9af9f86-0f99-41a1-8da1-2c70df7a09bf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 8 8)
+		(drill 8.4)
+		(layers "F&B.Cu" "*.Mask")
+		(uuid "396dd376-1277-4f67-92c6-2ebdba894a6f")
+	)
+	(embedded_fonts no)
+)
