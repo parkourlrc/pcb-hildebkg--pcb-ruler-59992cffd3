@@ -6,6 +6,7 @@
 	(property "Reference" "G***"
 		(at 0 0 0)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "4cb226e4-bfef-453b-be48-dba6817a68b5")
 		(effects
 			(font

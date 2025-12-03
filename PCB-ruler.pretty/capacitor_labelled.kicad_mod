@@ -7,6 +7,7 @@
 		(at 0.2 3.15 0)
 		(unlocked yes)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "676cbf6c-5c0e-44c9-b62c-b9d07f392b13")
 		(effects
 			(font
@@ -19,6 +20,7 @@
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
+		(hide yes)
 		(uuid "e3858e62-c96b-447f-a278-ffaef9089fc1")
 		(effects
 			(font
@@ -203,18 +205,6 @@
 			(font
 				(size 0.4064 0.4064)
 				(thickness 0.0508)
-			)
-		)
-	)
-	(fp_text user "${REFERENCE}"
-		(at 0 2.5 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(uuid "65c4e112-0e4b-4ef1-84c0-bb66e6412c9f")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
 			)
 		)
 	)
