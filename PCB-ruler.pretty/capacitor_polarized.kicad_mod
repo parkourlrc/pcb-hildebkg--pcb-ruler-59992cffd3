@@ -121,7 +121,7 @@
 		(uuid "cd1c5a78-0eb1-489c-a8a6-d62b1bf4c618")
 	)
 	(fp_text user "-"
-		(at 0.068188 3.30584 0)
+		(at 1.243188 3.30584 90)
 		(unlocked yes)
 		(layer "F.SilkS")
 		(uuid "63f84bc2-31e1-481a-88d8-a1cef581da8c")
