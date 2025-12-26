@@ -1,0 +1,148 @@
+(footprint "ohms_law_triangle"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "G***"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "42e34c46-ee45-4843-8848-7d381115c90b")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+			)
+		)
+	)
+	(property "Value" "LOGO"
+		(at 0.75 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "81bfab7e-c036-4ab6-897d-5f8e9a85e755")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "99f77539-bb49-4ac3-b455-a045f0b977ed")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "da9749a1-bd03-4eeb-837a-6d0476c7328b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(fp_line
+		(start -4.939932 4.09)
+		(end 0 -4.11)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "68f3a5a3-721b-4475-9587-163f0b3ee571")
+	)
+	(fp_line
+		(start 0.01 0.05)
+		(end 0.01 4.07)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2f7bbe9f-290e-4c24-b252-4972bed8292d")
+	)
+	(fp_line
+		(start 2.49 0.01)
+		(end -2.44 0.01)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8c1ca5b7-568b-4ed9-b477-ca5ae3a19749")
+	)
+	(fp_line
+		(start 4.956265 4.089999)
+		(end -4.939932 4.09)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6314eb1f-aed0-47ba-9909-7f5592911512")
+	)
+	(fp_line
+		(start 4.956265 4.089999)
+		(end 0 -4.11)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2d103fb9-85e4-4aa7-8e48-392c21768108")
+	)
+	(fp_text user "I"
+		(at -2.07 2.85 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "416fd64f-f03b-4a63-8ed0-43d0f4d4e0f8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "V"
+		(at -0.52 -0.87 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "41e676e3-c862-4e8b-8c7d-c0a30f156144")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "R"
+		(at 1.13 2.85 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d590af0d-54ae-4f11-9855-2875466ec46e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(embedded_fonts no)
+)
